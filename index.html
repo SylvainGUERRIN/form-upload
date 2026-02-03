@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Galerie Upload</title>
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+  </head>
+  <body>
+    <div class="upload-container">
+        <h2>Ma Galerie Photo</h2>
+
+        <form id="uploadForm" enctype="multipart/form-data" action="/">
+            <div class="form-group">
+                <label for="imageInput"
+                    >Sélectionnez une image (JPG ou PNG uniquement) :</label
+                >
+                <input name="imageInput" type="file" id="imageInput" accept=".jpg, .jpeg, .png" />
+            </div>
+        </form>
+
+        <div id="gallery" class="gallery"></div>
+    </div>
+
+    <script src="./assets/js/script.js"></script>
+  </body>
+</html>
